@@ -1,0 +1,16 @@
+# Visual Studio가 만드는 파일 (올리지 않음)
+.vs/
+x64/
+Debug/
+Release/
+Casino/x64/
+Casino/Debug/
+Casino/Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+
+# 플레이어 저장 파일 (각자 컴퓨터에만)
+casino_save.txt
